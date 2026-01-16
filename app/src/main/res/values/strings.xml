@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StopWatchApps</string>
+    <string name="mode_stopwatch">Stopwatch Mode</string>
+    <string name="mode_pomodoro">Pomodoro Mode (25 min)</string>
+    <string name="initial_time">00:00:00.000</string>
+    <string name="initial_timer">00:25:00.000</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="battery_save">Mode Hemat Baterai</string>
+    <string name="daily_stats">Total Belajar Hari Ini: %1$d menit</string>
+    <string name="history_title">Riwayat Penggunaan:</string>
+    <string name="notification_title">Timer Selesai!</string>
+    <string name="notification_text">Sesi belajar Pomodoro Anda telah berakhir.</string>
+</resources>

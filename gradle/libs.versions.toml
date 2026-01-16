@@ -1,0 +1,38 @@
+[versions]
+agp = "9.0.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+activity = "1.12.2"
+constraintlayout = "2.2.1"
+lottie = "6.4.0"
+glide = "4.16.0"
+mpandroidchart = "v3.1.0"
+room = "2.6.1"
+toasty = "1.5.2"
+timber = "5.0.1"
+eventbus = "3.3.1"
+circularprogressbar = "3.1.0"
+
+[libraries]
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+# Third party libraries
+lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottie" }
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+mpandroidchart = { group = "com.github.PhilJay", name = "MPAndroidChart", version.ref = "mpandroidchart" }
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+toasty = { group = "com.github.GrenderG", name = "Toasty", version.ref = "toasty" }
+timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber" }
+eventbus = { group = "org.greenrobot", name = "eventbus", version.ref = "eventbus" }
+circularprogressbar = { group = "com.mikhaellopez", name = "circularprogressbar", version.ref = "circularprogressbar" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
